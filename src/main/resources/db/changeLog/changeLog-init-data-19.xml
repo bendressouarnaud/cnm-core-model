@@ -1,0 +1,204 @@
+<?xml version="1.1" encoding="UTF-8" standalone="no"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog" xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext" xmlns:pro="http://www.liquibase.org/xml/ns/pro" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet  author="ankk (manually)"  id="17102026-2314">
+
+        <!-- LAGUNE SUD -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test2@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='2'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='2'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- LAGUNES EST -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test3@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='3'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='3'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- ABENGOUROU -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test4@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='4'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='4'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- BONDOUKOU -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test5@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='5'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='5'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- BOUAKE -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test6@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='6'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='6'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- DALOA -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test7@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='7'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='7'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- KORHOGO -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test8@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='8'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='8'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- MAN -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test9@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='9'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='9'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- ODIENNE -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test10@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='10'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='10'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- SAN-PEDRO -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test11@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='11'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='11'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+        <!-- YAMOUSSOUKRO -->
+        <insert tableName='utilisateur'>
+            <column name='version' value='0'/>
+            <column name='actif' value='true'/>
+            <column name='code' value=''/>
+            <column name='contact' value='0600010203'/>
+            <column name='email' value='test12@gmail.com'/>
+            <column name='nom' value='Test'/>
+            <column name='prenom' value='12'/>
+            <column name='pwd' value='1990'/>
+            <column name='crm_id' value='12'/>
+            <column name='partenaire_id' value='1'/>
+            <column name='profil_id' value='10'/>
+            <column name='fcm' value=''/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP"/>
+        </insert>
+
+    </changeSet>
+</databaseChangeLog>
