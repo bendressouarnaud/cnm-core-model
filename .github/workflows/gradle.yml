@@ -21,6 +21,10 @@ jobs:
       with:
         java-version: '21'
         distribution: 'temurin'
+        check-latest: true          # Forces download instead of using vulnerable runner cache
+
+    - name: Verify Java version
+      run: java -version
 
     # Configure Gradle for optimal use in GitHub Actions, including caching of downloaded dependencies.
     # See: https://github.com/gradle/actions/blob/main/setup-gradle/README.md
@@ -34,7 +38,7 @@ jobs:
       uses: mr-smithers-excellent/docker-build-push@v7
       with:
         image: ngbandama/cnm-core
-        tags: 1.0.19
+        tags: 1.0.20
         registry: docker.io
         username: ${{ secrets.DOCKER_USERNAME }}
         password: ${{ secrets.DOCKER_PASSWORD }}
@@ -45,5 +49,5 @@ jobs:
         username: ${{ secrets.VPS_USER }}
         key: ${{ secrets.SSH_PRIVATE }}
         script: |
-          docker pull ngbandama/cnm-core:1.0.19
-          docker service update --image ngbandama/cnm-core:1.0.19 --force cnmci_core
+          docker pull ngbandama/cnm-core:1.0.20
+          docker service update --image ngbandama/cnm-core:1.0.20 --force cnmci_core

@@ -50,6 +50,7 @@ public class Entreprise extends AbstractEntity{
     private String numeroCnps;
     private String compteContribuable;
     private String ilotLot;
+    @Column(unique = true)
     private String contact;
     private String adresse;
     private String quartier;
