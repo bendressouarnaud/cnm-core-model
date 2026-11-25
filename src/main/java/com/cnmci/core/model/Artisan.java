@@ -184,6 +184,9 @@ public class Artisan extends AbstractEntity{
     private OffsetDateTime suiviCallCenterDate;
     private OffsetDateTime datePrevisionellePaiement;
 
+    @Column(length = 11)
+    private String nni;
+
     @ManyToOne(fetch = LAZY)
     @JoinColumn(name = "compte_bancaire_id", nullable = true ,
             foreignKey = @ForeignKey(name = "FK_compte_bancaire_artisan"))
