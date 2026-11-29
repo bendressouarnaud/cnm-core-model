@@ -30,6 +30,12 @@ import static jakarta.persistence.FetchType.LAZY;
                 @Index(name = "sous_prefecture_entreprise_id_idx", columnList = "sous_prefecture_id"),
 
                 @Index(name = "quartier_entreprise_id_idx", columnList = "quartier_siege_id")
+        },
+        uniqueConstraints = {
+            @UniqueConstraint(
+                name = "uk_raison_sociale_contact",
+                columnNames = {"raison_sociale", "contact"}
+            )
         }
 )
 @NoArgsConstructor
@@ -50,7 +56,6 @@ public class Entreprise extends AbstractEntity{
     private String numeroCnps;
     private String compteContribuable;
     private String ilotLot;
-    @Column(unique = true)
     private String contact;
     private String adresse;
     private String quartier;
