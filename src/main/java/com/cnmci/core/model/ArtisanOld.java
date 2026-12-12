@@ -27,4 +27,7 @@ public class ArtisanOld extends AbstractEntity{
     private String numeroRegistre; // 76
     private OffsetDateTime dateFinValidite; // 161
 
+    private String communeActivite;
+    private OffsetDateTime dateCreationEntreprise;
+
 }
