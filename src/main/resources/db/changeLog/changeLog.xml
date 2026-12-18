@@ -1578,4 +1578,5 @@
     <include file="db/changeLog/changeLog-55.xml"/>
     <include file="db/changeLog/changeLog-56.xml"/>
     <include file="db/changeLog/changeLog-57.xml"/>
+    <include file="db/changeLog/changeLog-58.xml"/>
 </databaseChangeLog>

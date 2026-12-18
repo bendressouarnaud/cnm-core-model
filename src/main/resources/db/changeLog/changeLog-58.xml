@@ -1,0 +1,58 @@
+<?xml version="1.1" encoding="UTF-8" standalone="no"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog" xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext" xmlns:pro="http://www.liquibase.org/xml/ns/pro" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet author="ankk (generated)" id="1797600194583-2">
+        <createSequence incrementBy="50" sequenceName="demande_mutation_seq" startValue="1"/>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-3">
+        <createTable tableName="demande_mutation">
+            <column autoIncrement="true" name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="demande_mutationPK"/>
+            </column>
+            <column name="created_at" type="TIMESTAMP(6) WITHOUT TIME ZONE"/>
+            <column name="updated_at" type="TIMESTAMP(6) WITHOUT TIME ZONE"/>
+            <column name="version" type="INTEGER">
+                <constraints nullable="false"/>
+            </column>
+            <column name="requester_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="requester_type" type="VARCHAR(255)"/>
+            <column name="statut_paiement" type="INTEGER">
+                <constraints nullable="false"/>
+            </column>
+            <column name="commune_destination_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="commune_origine_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="utilisateur_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-4">
+        <createIndex indexName="commune_destination_mutation_id_idx" tableName="demande_mutation">
+            <column name="commune_destination_id"/>
+        </createIndex>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-5">
+        <createIndex indexName="commune_origine_mutation_id_idx" tableName="demande_mutation">
+            <column name="commune_origine_id"/>
+        </createIndex>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-6">
+        <createIndex indexName="utilisateur_mutation_id_idx" tableName="demande_mutation">
+            <column name="utilisateur_id"/>
+        </createIndex>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-7">
+        <addForeignKeyConstraint baseColumnNames="commune_destination_id" baseTableName="demande_mutation" constraintName="FK_commune_destination_mutation" deferrable="false" initiallyDeferred="false" referencedColumnNames="id" referencedTableName="commune" validate="true"/>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-8">
+        <addForeignKeyConstraint baseColumnNames="commune_origine_id" baseTableName="demande_mutation" constraintName="FK_commune_origine_mutation" deferrable="false" initiallyDeferred="false" referencedColumnNames="id" referencedTableName="commune" validate="true"/>
+    </changeSet>
+    <changeSet author="ankk (generated)" id="1797600194583-9">
+        <addForeignKeyConstraint baseColumnNames="utilisateur_id" baseTableName="demande_mutation" constraintName="FK_utilisateur_mutation" deferrable="false" initiallyDeferred="false" referencedColumnNames="id" referencedTableName="utilisateur" validate="true"/>
+    </changeSet>
+</databaseChangeLog>

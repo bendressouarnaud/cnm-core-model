@@ -1,0 +1,40 @@
+package com.cnmci.core.model;
+
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.experimental.SuperBuilder;
+
+import static jakarta.persistence.FetchType.LAZY;
+
+@Getter
+@Setter
+@SuperBuilder
+@Entity
+@NoArgsConstructor
+@Table(
+    indexes = {
+        @Index(name = "utilisateur_mutation_id_idx", columnList = "utilisateur_id"),
+        @Index(name = "commune_destination_mutation_id_idx", columnList = "commune_destination_id"),
+        @Index(name = "commune_origine_mutation_id_idx", columnList = "commune_origine_id")
+    }
+)
+public class DemandeMutation extends AbstractEntity {
+
+    @ManyToOne(fetch = LAZY)
+    @JoinColumn(name = "commune_origine_id", nullable = false, foreignKey = @ForeignKey(name = "FK_commune_origine_mutation"))
+    private Commune communeOrigine;
+
+    @ManyToOne(fetch = LAZY)
+    @JoinColumn(name = "commune_destination_id", nullable = false, foreignKey = @ForeignKey(name = "FK_commune_destination_mutation"))
+    private Commune communeDestination;
+
+    @ManyToOne(fetch = LAZY)
+    @JoinColumn(name = "utilisateur_id", nullable = false, foreignKey = @ForeignKey(name = "FK_utilisateur_mutation"))
+    private Utilisateur utilisateur;
+
+    private long requesterId;
+    private String requesterType;
+    private int statutPaiement;
+}
