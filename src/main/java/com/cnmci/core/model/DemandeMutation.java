@@ -20,6 +20,12 @@ import static jakarta.persistence.FetchType.LAZY;
         @Index(name = "commune_origine_mutation_id_idx", columnList = "commune_origine_id"),
         @Index(name = "quartier_origine_mutation_id_idx", columnList = "quartier_origine_id"),
         @Index(name = "quartier_destination_mutation_id_idx", columnList = "quartier_destination_id"),
+    },
+    uniqueConstraints = {
+        @UniqueConstraint(
+            name = "uk_requester_id_type_paiement",
+            columnNames = {"requester_id", "requester_type", "statut_paiement"}
+        )
     }
 )
 public class DemandeMutation extends AbstractEntity {
