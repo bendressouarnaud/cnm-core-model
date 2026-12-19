@@ -10,7 +10,8 @@ public enum CategorieEnrolement {
     ARTISAN(1),
     APPRENTI(2),
     COMPAGNON(3),
-    LIVRAISON(4);
+    LIVRAISON(4),
+    MUTATION(5);
 
     private final int value;
 }
